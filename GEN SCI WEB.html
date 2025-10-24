@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Niels Bohr Biography</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body { 
+            font-family: 'Lato', sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            background: linear-gradient(135deg, #e3f2fd 0%, #f3e5f5 100%); 
+            color: #333; 
+            line-height: 1.8; 
+            animation: fadeIn 1s ease-in; 
+        }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        header { 
+            background: linear-gradient(135deg, #4A90E2 0%, #357ABD 100%), url('https://upload.wikimedia.org/wikipedia/commons/6/6d/Niels_Bohr.jpg') no-repeat center/cover; 
+            color: white; 
+            padding: 60px 20px; 
+            text-align: center; 
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2); 
+            position: relative; 
+        }
+        header::before { 
+            content: ''; 
+            position: absolute; 
+            top: 0; left: 0; right: 0; bottom: 0; 
+            background: rgba(0,0,0,0.3); 
+            z-index: 1; 
+        }
+        header h1, header p { position: relative; z-index: 2; }
+        header h1 { 
+            margin: 0; 
+            font-family: 'Playfair Display', serif; 
+            font-size: 3em; 
+            font-weight: 700; 
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5); 
+        }
+        header p { font-size: 1.2em; font-weight: 300; }
+        section { 
+            max-width: 1300px; 
+            margin: 30px auto; 
+            padding: 30px; 
+            background: rgba(255,255,255,0.95); 
+            border-radius: 15px; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1); 
+            margin-bottom: 30px; 
+            transition: transform 0.3s ease, box-shadow 0.3s ease; 
+        }
+        footer {
+             background: linear-gradient(135deg, #4A90E2 0%, #357ABD 100%), url('https://upload.wikimedia.org/wikipedia/commons/6/6d/Niels_Bohr.jpg') no-repeat center/cover; 
+            color: white; 
+            padding: 60px 20px; 
+            text-align: center; 
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2); 
+            position: relative; 
+        }
+           
+        footer::before { 
+            content: ''; 
+            position: absolute; 
+            top: 0; left: 0; right: 0; bottom: 0; 
+            background: rgba(0,0,0,0.3); 
+            z-index: 1; 
+        }
+        footer h1, footer p { position: relative; z-index: 2; }
+        footer h1 { 
+            margin: 0; 
+            font-family: 'Playfair Display', serif; 
+            font-size: 3em; 
+            font-weight: 700; 
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5); 
+        }
+         footer p { font-size: 1.2em; font-weight: 300; }
+        section { 
+            max-width: 1300px; 
+            margin: 30px auto; 
+            padding: 30px; 
+            background: rgba(255,255,255,0.95); 
+            border-radius: 15px; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1); 
+            margin-bottom: 30px; 
+            transition: transform 0.3s ease, box-shadow 0.3s ease; 
+        }
+        section:hover { transform: translateY(-5px); box-shadow: 0 15px 40px rgba(0,0,0,0.15); }
+        h2 { 
+            color: #4A90E2; 
+            font-family: 'Playfair Display', serif; 
+            font-weight: 700; 
+            border-bottom: 3px solid #4A90E2; 
+            padding-bottom: 15px; 
+            margin-bottom: 20px; 
+            font-size: 2em; 
+        }
+        .gallery, .family { 
+            display: flex; 
+            flex-wrap: wrap; 
+            gap: 25px; 
+            justify-content: center; 
+        }
+        .gallery-item, .family-member { 
+            text-align: center; 
+            max-width: 320px; 
+            background: #fff; 
+            border-radius: 12px; 
+            padding: 20px; 
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1); 
+            transition: transform 0.3s ease, box-shadow 0.3s ease; 
+        }
+        .gallery-item:hover, .family-member:hover { 
+            transform: scale(1.05); 
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2); 
+        }
+        .gallery-item img, .family-member img { 
+            width: 100%; 
+            height: 220px; 
+            object-fit: cover; 
+            border-radius: 10px; 
+            box-shadow: 0 3px 10px rgba(0,0,0,0.15); 
+        }
+        .carousel {  
+            overflow: hidden; 
+            width: 700px;
+            background-color: #1e272e;
+            padding: 30px 0; 
+            margin-top: 60px;
+            border-radius: 5px;
+            box-shadow: 20px 35px 35px rgba(0,0,0,0.5); 
+        }
+        
+        .image-container{
+            display: grid;
+            grid-auto-flow: column;
+            grid-auto-columns: 250px;
+            justify-items: stretch;
+            animation: animation 6s linear infinite;
+        }
+        
+        .image-container img{
+            width: 200px;
+            height: 270px;
+            border-radius: 12px;
+            object-fit: cover;
+            border: 1px solid #a5b1c2;
+        }
+
+        @keyframes animation{
+            to{
+                translate: calc(-4*250px)
+            }
+        }
+        .meaning { 
+            display: none; 
+            margin-top: 15px; 
+            padding: 20px; 
+            background: linear-gradient(135deg, #e8f4fd 0%, #d1ecf1 100%); 
+            border-left: 5px solid #4A90E2; 
+            border-radius: 10px; 
+            animation: slideIn 0.5s ease; 
+        }
+        @keyframes slideIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        #panorama { 
+            width: 100%; 
+            height: 450px; 
+            border-radius: 12px; 
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15); 
+        }
+        .tour-instructions { 
+            margin-bottom: 20px; 
+            font-style: italic; 
+            color: #666; 
+        }
+        footer { 
+            text-align: center; 
+            padding: 30px; 
+            background: linear-gradient(135deg, #4A90E2 0%, #357ABD 100%); 
+            color: white; 
+            font-weight: 300; 
+            box-shadow: 0 -5px 15px rgba(0,0,0,0.1); 
+        }
+        @media (max-width: 768px) { 
+            .gallery, .family { flex-direction: column; align-items: center; }
+            .carousel-item { min-width: 250px; }
+            header h1 { font-size: 2.5em; }
+            section { padding: 20px; }
+        }
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Niels Bohr: Pioneer of Quantum Physics</h1>
+        <p>Explore his Life, Family, and Groundbreaking Contributions.</p>
+    </header>
+    
+    <section id="biography">
+        <h2>Biography</h2>
+        <p>Niels Henrik David Bohr (1885–1962) was a Danish physicist who made foundational contributions to understanding atomic structure and quantum theory. He attended Gammelholm Latin School in Copenhagen for his early education and later studied at the University of Copenhagen, where he earned his master's degree in 1909 and his doctorate in 1911 under Christian Christiansen. Bohr conducted postdoctoral research in England, working with J.J. Thomson at Cambridge University and Ernest Rutherford at the University of Manchester, which influenced his atomic model. He won the Nobel Prize in Physics in 1922 for his work on the structure of atoms and radiation. Bohr's model of the atom, with electrons orbiting the nucleus in discrete energy levels, revolutionized physics. He also played a key role in the Manhattan Project and advocated for peaceful uses of nuclear energy.</p>
+        <div class="gallery">
+            <div class="gallery-item">
+                <img src="Gamelholm.jpg" alt="Gammelholm Latin School">
+                <h3>Gammelholm Latin School</h3>
+                <p>Bohr's early education school in Copenhagen (now Øregård Gymnasium).</p>
+            </div>
+            <div class="gallery-item">
+                <img src="Copenhagen.jpg" alt="University of Copenhagen">
+                <h3>University of Copenhagen</h3>
+                <p>Where Bohr earned his master's (1909) and doctorate (1911) in physics.</p>
+            </div>
+        </div>
+    </section>
+    
+    <section id="siblings">
+        <h2>Siblings</h2>
+        <div class="family">
+            <div class="family-member">
+                <img src="Harald2.jfif" alt="Harald Bohr">
+                <h3>Harald Bohr (1887–1951)</h3>
+                <p>A mathematician known for his work in almost periodic functions and the Bohr–Mollerup theorem.</p>
+            </div>
+           
+        </div>
+    </section>
+    
+    <section id="family">
+        <h2>Family</h2>
+        <div class="family">
+            <div class="family-member">
+                <img src="Christian.jpg" alt="Christian Bohr">
+                <h3>Christian Bohr (Father, 1855–1911)</h3>
+                <p>A physiology professor at the University of Copenhagen, known for his research on respiration, blood gases, and acid-base balance. He influenced Niels's interest in science.</p>
+            </div>
+            <div class="family-member">
+                <img src="ellen.jpg" alt="Ellen Adler Bohr">
+                <h3>Ellen Adler Bohr (Mother, 1860–1930)</h3>
+                <p>Daughter of a prominent Jewish banking family. She was involved in philanthropy and supported Niels's education, fostering a nurturing home environment.</p>
+            </div>
+            <div class="family-member">
+                <img src="margreth.jpg" alt="Margrethe Nørlund Bohr">
+                <h3>Margrethe Nørlund Bohr (Wife, 1890–1984)</h3>
+                <p>A physicist who collaborated with Niels. They married in 1912 and had three sons. She managed the household and supported his work.</p>
+            </div>
+            <div class="family-member">
+                <img src="aage.webp" alt="Aage Bohr">
+                <h3>Aage Bohr (Son, 1922–2009)</h3>
+                <p>A physicist who won the Nobel Prize in 1975 for his work on nuclear structure. He followed in his father's footsteps.</p>
+            </div>
+            <div class="family-member">
+                <img src="erik.jpg" alt="Erik Bohr">
+                <h3>Erik Bohr (Son, 1924–1990)</h3>
+                <p>A chemical engineer and physician. He worked in medical research and was less publicly known than his brothers.</p>
+            </div>
+            <div class="family-member">
+                <img src="hans.jpg" alt="Hans Henrik Bohr">
+                <h3>Hans Henrik Bohr (Son, 1928–2015)</h3>
+                <p>A physician and researcher in cardiology. He contributed to medical science and was the youngest son.</p>
+            </div>
+        </div>
+    </section>
+    
+    <section id="contributions">
+        <h2>Contributions to Science </h2>
+        <div class="carousel">
+            <div class="image-container">
+                <img src="Model atom.png" alt="">
+                <img src="model 5.png" alt="">
+                <img src="model 4.jpg" alt="">
+
+                <img src="hydrogen.png" alt="">
+                <img src="bohr.jpg" alt="">
+            </div>
+        </div>
+
+    </section>
+    
+    <section id="works-gallery">
+        <h2>Gallery of His Work</h2>
+        <div class="gallery">
+            <div class="gallery-item">
+                <img src="model 3.webp" alt="Bohr's Atomic Model">
+                <h3>Bohr's Atomic Model (1913)</h3>
+                <p>The Bohr model, proposed by Niels Bohr in 1913, describes an atom with a central nucleus and electrons orbiting it in specific, fixed circular paths called shells or energy levels. Each orbit has a set amount of energy, and electrons can jump to a higher or lower orbit by absorbing or emitting energy, respectively. This model explains the structure of atoms and the discrete energy spectra they produce. </p>
+            </div>
+        </section>   
+        
+    <section id="works-gallery">
+        <h2> Niel Bohr's House</h2> 
+        <div class="gallery">
+            <div class="gallery-item">
+                <img src="house.jpg" alt="Bohr's house">
+                
+                </div>
+            </div>   
+    </section>    
+            
+ <footer>
+    <p>© 2025 Niels Bohr Website. Submitted by Group 3</a></p>
+</footer>
+</html>
